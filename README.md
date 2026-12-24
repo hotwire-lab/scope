@@ -30,7 +30,7 @@ Turn a **Seeed Studio XIAO ESP32-S3** or **XIAO ESP32-C6** into a real-time **4-
 ## Benchtop Oscilloscope Features
 
 - **Unified HotWire Shell (`hotwire-core`):**
-  - Top toolbar with instant **Logic / Scope / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v1.1.1+`), swipeable mobile **BottomSheet** Web Flasher, and Web Serial (Desktop) / WebUSB (Android) auto-reconnect.
+  - Top toolbar with instant **Logic / Scope / Bench / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v1.1.1+`), swipeable mobile **BottomSheet** Web Flasher, and Web Serial (Desktop) / WebUSB (Android) auto-reconnect.
 - **Authentic 10×8 Graticule & Digital Phosphor:**
   - 10×8 division grid with 5-subdivision center crosshair ticks, two-pass phosphor glow, smooth monotone cubic Hermite spline interpolation when zoomed in (`>= 4 px/sample`) with sample dots (`>= 10 px/sample`), cursor-anchored mouse wheel zoom, and two-finger touch pinch-to-zoom / pan (`PinchPanTracker`).
 - **Independent Per-Channel Vertical Controls (`ChannelStrip`):**
